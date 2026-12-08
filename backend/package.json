@@ -28,5 +28,8 @@
   },
   "dependencies": {
     "@openzeppelin/contracts": "^5.4.0"
+  },
+  "overrides": {
+    "ws": "^8.23.1"
   }
 }
