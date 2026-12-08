@@ -28,7 +28,7 @@ Quick start
   - Frontend: run dev server — see [Frontend README](./frontend/README.md)
 
 Live site
-- https://test-token-faucet.casaislabs.com/
+- https://test-token-faucet.martincasais.com/
 
 Notes
 - Keep secrets out of version control; never commit `.env` files.

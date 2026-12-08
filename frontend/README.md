@@ -4,7 +4,7 @@ A modern frontend to interact with an ERC‑20 faucet on the Sepolia network. It
 
 ## Live site
 
-- https://test-token-faucet.casaislabs.com/
+- https://test-token-faucet.martincasais.com/
 
 ## Key features
 
